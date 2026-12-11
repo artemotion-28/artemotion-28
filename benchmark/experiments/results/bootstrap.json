@@ -1,0 +1,698 @@
+{
+ "singles": {
+  "ST2 Predict 0.5": {
+   "estimate": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ]
+  },
+  "ST2 Copy the source": {
+   "estimate": 1.0534623634226612,
+   "ci": [
+    0.929539719870997,
+    1.170242366271219
+   ]
+  },
+  "ST2 Target prior": {
+   "estimate": 0.8814197418682009,
+   "ci": [
+    0.8266676241991466,
+    0.936648067900884
+   ]
+  },
+  "ST2 ST2 multi-source + persona Gemma 3 12B": {
+   "estimate": 0.7245374989696487,
+   "ci": [
+    0.6491572749660612,
+    0.7897248234142332
+   ]
+  },
+  "ST2 ST2 source/prior blend (official baseline)": {
+   "estimate": 0.7953844978600454,
+   "ci": [
+    0.7275164659112668,
+    0.857212614483921
+   ]
+  },
+  "ST2 ST2 multi-source + CLIP image + persona Gemma 3 12B": {
+   "estimate": 0.7146043802995823,
+   "ci": [
+    0.6350972988419087,
+    0.7807865246628055
+   ]
+  },
+  "ST2 ST2 multi-source + CLIP image": {
+   "estimate": 0.7145545462048842,
+   "ci": [
+    0.633191823479966,
+    0.7800919585720064
+   ]
+  },
+  "ST2 ST2 multi-source": {
+   "estimate": 0.7297372247513506,
+   "ci": [
+    0.6525586607595183,
+    0.7963047783420811
+   ]
+  },
+  "ST2 ST2 multi-source + persona Qwen2.5-VL-7B": {
+   "estimate": 0.727851902459445,
+   "ci": [
+    0.6506484301116501,
+    0.7905688820398904
+   ]
+  },
+  "ST2 ST2 multi-source + CLIP image + persona Qwen2.5-VL-7B": {
+   "estimate": 0.715503342763449,
+   "ci": [
+    0.634205615626949,
+    0.7793745062614603
+   ]
+  },
+  "ST2 ST2 per-pair calibration": {
+   "estimate": 0.7896888109432,
+   "ci": [
+    0.7178183401373399,
+    0.8530528960351674
+   ]
+  },
+  "ST3 ST3 DINOv2-B, shared weights (contrast)": {
+   "estimate": 0.3703340961556407,
+   "ci": [
+    0.3028544175801811,
+    0.4316166274407254
+   ]
+  },
+  "ST3 ST3 CLIP ViT-B/32, shared weights (contrast)": {
+   "estimate": 0.3704875642339027,
+   "ci": [
+    0.30295046153885863,
+    0.4317831310573863
+   ]
+  },
+  "ST3 ST3 language prior (contrast)": {
+   "estimate": 0.36439374656951723,
+   "ci": [
+    0.3002306976292568,
+    0.42350026617902015
+   ]
+  },
+  "ST3 ST3 prior + persona Gemma 3 12B (contrast) (contrast)": {
+   "estimate": 0.37056650423802917,
+   "ci": [
+    0.30497758355288324,
+    0.43127691567436177
+   ]
+  },
+  "ST3 ST3 prior + persona Gemma 3 12B (shared) (contrast)": {
+   "estimate": 0.3429338660464974,
+   "ci": [
+    0.2769974895570393,
+    0.40697788153272557
+   ]
+  },
+  "ST3 ST3 prior + persona Qwen2.5-VL-7B (shared) (contrast)": {
+   "estimate": 0.38103669432333187,
+   "ci": [
+    0.3152964995794998,
+    0.44500025037477825
+   ]
+  },
+  "ST3 ST3 nearest training paintings (CLIP) (contrast)": {
+   "estimate": 0.39336690409423025,
+   "ci": [
+    0.32642931040184897,
+    0.4581038144510508
+   ]
+  },
+  "ST3 ST3 prior + persona Qwen2.5-VL-7B (contrast) (contrast)": {
+   "estimate": 0.3812900788551078,
+   "ci": [
+    0.3153853692187882,
+    0.44341307025458543
+   ]
+  },
+  "ST3 ST3 DINOv2-B, language-specific (contrast)": {
+   "estimate": 0.4320665802909543,
+   "ci": [
+    0.3685234733019844,
+    0.49429724219572635
+   ]
+  },
+  "ST3 ST3 CLIP ViT-B/32, language-specific (contrast)": {
+   "estimate": 0.4485125890838452,
+   "ci": [
+    0.383577283814368,
+    0.5089404257693244
+   ]
+  },
+  "ST3 ST3 SigLIP B/16, language-specific (contrast)": {
+   "estimate": 0.4486361594259418,
+   "ci": [
+    0.38603227942156393,
+    0.5092647201251979
+   ]
+  },
+  "ST3 ST3 style + genre metadata, language-specific (contrast)": {
+   "estimate": 0.4263889916893302,
+   "ci": [
+    0.35821000963169913,
+    0.48827051446551006
+   ]
+  },
+  "ST3 ST3 prior + persona Gemma 3 12B (by language) (contrast)": {
+   "estimate": 0.35295838697129706,
+   "ci": [
+    0.2841052544649263,
+    0.4185795025426747
+   ]
+  },
+  "ST3 ST3 prior + persona Qwen2.5-VL-7B (by language) (contrast)": {
+   "estimate": 0.38661514695430743,
+   "ci": [
+    0.3194195844901101,
+    0.4507089747313718
+   ]
+  },
+  "ST3 ST3 SigLIP B/16, shared weights (contrast)": {
+   "estimate": 0.3696027693914216,
+   "ci": [
+    0.3017821992321293,
+    0.4311517344991448
+   ]
+  }
+ },
+ "comparisons": [
+  {
+   "comparison": "ST1 fusion gain: ST1 TF-IDF char 2-4 + linear SVM (+ CLIP)",
+   "difference": -0.0016280166300179921,
+   "ci": [
+    -0.011798424133157015,
+    0.008882306807246372
+   ],
+   "p_one_sided": 0.5948,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST1 fusion gain: ST1 fine-tuned mSigLIP",
+   "difference": 0.010734044747502891,
+   "ci": [
+    -0.0017434306971539537,
+    0.01959310703786959
+   ],
+   "p_one_sided": 0.0508,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST1 fusion gain: ST1 frozen LaBSE + CLIP, logistic regression",
+   "difference": 0.00418046249244064,
+   "ci": [
+    -0.008593354186860398,
+    0.015491970460610866
+   ],
+   "p_one_sided": 0.2908,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST1 fusion gain: ST1 frozen LaBSE + SigLIP, logistic regression",
+   "difference": 0.007816494960833531,
+   "ci": [
+    -0.006173729543925931,
+    0.020539155830443155
+   ],
+   "p_one_sided": 0.1448,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST1 fusion gain: ST1 frozen mE5-base + CLIP, logistic regression",
+   "difference": 0.024266613582967445,
+   "ci": [
+    0.013047630089071333,
+    0.03535562179879033
+   ],
+   "p_one_sided": 0.0,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST1 fusion gain: ST1 frozen mE5-base + SigLIP, logistic regression",
+   "difference": 0.01683308341321904,
+   "ci": [
+    0.004043737085180884,
+    0.028083574398872737
+   ],
+   "p_one_sided": 0.0032,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST1 fusion gain: ST1 zero-shot Gemma 3 12B",
+   "difference": 0.021072502494753287,
+   "ci": [
+    0.008085999364946493,
+    0.032147014087227706
+   ],
+   "p_one_sided": 0.0004,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST1 fusion gain: ST1 zero-shot Qwen2.5-VL-7B",
+   "difference": 0.04891440378097134,
+   "ci": [
+    0.028012426858838296,
+    0.065286036915246
+   ],
+   "p_one_sided": 0.0,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST1 gain(mE5+CLIP) - gain(LaBSE+CLIP)",
+   "difference": 0.020086151090526805,
+   "ci": [
+    0.008799534756411289,
+    0.032880348233048334
+   ],
+   "p_one_sided": 0.0004,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST2 log loss: Copy the source vs Predict 0.5",
+   "difference": 0.0534623634226612,
+   "ci": [
+    -0.07046028012900298,
+    0.1702423662712188
+   ],
+   "p_one_sided": 0.7894,
+   "better": "lower"
+  },
+  {
+   "comparison": "ST2 log loss: Target prior vs Predict 0.5",
+   "difference": -0.11858025813179907,
+   "ci": [
+    -0.17333237580085342,
+    -0.0633519320991161
+   ],
+   "p_one_sided": 0.0,
+   "better": "lower"
+  },
+  {
+   "comparison": "ST2 log loss: ST2 source/prior blend (official baseline) vs Target prior",
+   "difference": -0.08603524400815554,
+   "ci": [
+    -0.1329169796122937,
+    -0.0483861264613683
+   ],
+   "p_one_sided": 0.0,
+   "better": "lower"
+  },
+  {
+   "comparison": "ST2 log loss: ST2 per-pair calibration vs ST2 source/prior blend (official baseline)",
+   "difference": -0.0056956869168454105,
+   "ci": [
+    -0.018750506142184882,
+    0.004411620108466024
+   ],
+   "p_one_sided": 0.1234,
+   "better": "lower"
+  },
+  {
+   "comparison": "ST2 log loss: ST2 multi-source vs ST2 source/prior blend (official baseline)",
+   "difference": -0.06564727310869478,
+   "ci": [
+    -0.08908521745274284,
+    -0.04582858379211477
+   ],
+   "p_one_sided": 0.0,
+   "better": "lower"
+  },
+  {
+   "comparison": "ST2 log loss: ST2 multi-source vs ST2 per-pair calibration",
+   "difference": -0.05995158619184937,
+   "ci": [
+    -0.07692449701665341,
+    -0.043422053470217645
+   ],
+   "p_one_sided": 0.0,
+   "better": "lower"
+  },
+  {
+   "comparison": "ST2 log loss: ST2 multi-source + CLIP image vs ST2 multi-source",
+   "difference": -0.015182678546466377,
+   "ci": [
+    -0.03309609460581915,
+    -0.002482978949870422
+   ],
+   "p_one_sided": 0.013,
+   "better": "lower"
+  },
+  {
+   "comparison": "ST2 log loss: ST2 multi-source + persona Qwen2.5-VL-7B vs ST2 multi-source",
+   "difference": -0.0018853222919056334,
+   "ci": [
+    -0.011434901317553647,
+    0.003406556410139448
+   ],
+   "p_one_sided": 0.184,
+   "better": "lower"
+  },
+  {
+   "comparison": "ST2 log loss: ST2 multi-source + CLIP image + persona Qwen2.5-VL-7B vs ST2 multi-source + CLIP image",
+   "difference": 0.000948796558564724,
+   "ci": [
+    -0.007603842597050578,
+    0.008319771957759943
+   ],
+   "p_one_sided": 0.514,
+   "better": "lower"
+  },
+  {
+   "comparison": "ST2 log loss: ST2 multi-source + persona Gemma 3 12B vs ST2 multi-source",
+   "difference": -0.005199725781701914,
+   "ci": [
+    -0.011824385436358543,
+    0.0018785938887649855
+   ],
+   "p_one_sided": 0.0876,
+   "better": "lower"
+  },
+  {
+   "comparison": "ST2 log loss: ST2 multi-source + CLIP image + persona Gemma 3 12B vs ST2 multi-source + CLIP image",
+   "difference": 4.9834094698053555e-05,
+   "ci": [
+    -0.005969418781885399,
+    0.0073965640669386755
+   ],
+   "p_one_sided": 0.5822,
+   "better": "lower"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 CLIP ViT-B/32, shared weights vs ST3 language prior",
+   "difference": 0.0060938176643854924,
+   "ci": [
+    -0.004037867211302005,
+    0.016319062344814825
+   ],
+   "p_one_sided": 0.1156,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 SigLIP B/16, shared weights vs ST3 language prior",
+   "difference": 0.0052090228219043855,
+   "ci": [
+    -0.005042622967503493,
+    0.015707923101466712
+   ],
+   "p_one_sided": 0.1562,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 DINOv2-B, shared weights vs ST3 language prior",
+   "difference": 0.0059403495861234945,
+   "ci": [
+    -0.004331129444481256,
+    0.0161039214318696
+   ],
+   "p_one_sided": 0.121,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 CLIP ViT-B/32, language-specific vs ST3 CLIP ViT-B/32, shared weights",
+   "difference": 0.0780250248499425,
+   "ci": [
+    0.03638012143307936,
+    0.12060295004575444
+   ],
+   "p_one_sided": 0.0,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 SigLIP B/16, language-specific vs ST3 SigLIP B/16, shared weights",
+   "difference": 0.0790333900345202,
+   "ci": [
+    0.03187287863294483,
+    0.1284015914538584
+   ],
+   "p_one_sided": 0.0006,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 DINOv2-B, language-specific vs ST3 DINOv2-B, shared weights",
+   "difference": 0.06173248413531357,
+   "ci": [
+    0.0012320360525917616,
+    0.12179016309854482
+   ],
+   "p_one_sided": 0.024,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 SigLIP B/16, language-specific vs ST3 CLIP ViT-B/32, language-specific",
+   "difference": 0.00012357034209659057,
+   "ci": [
+    -0.027026258353434744,
+    0.027437751146501953
+   ],
+   "p_one_sided": 0.4992,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 CLIP ViT-B/32, language-specific vs ST3 DINOv2-B, language-specific",
+   "difference": 0.01644600879289093,
+   "ci": [
+    -0.025488354602275443,
+    0.05891400581485513
+   ],
+   "p_one_sided": 0.2236,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 style + genre metadata, language-specific vs ST3 language prior",
+   "difference": 0.06199524511981297,
+   "ci": [
+    0.001964207876379052,
+    0.11973967648379637
+   ],
+   "p_one_sided": 0.021,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 CLIP ViT-B/32, language-specific vs ST3 style + genre metadata, language-specific",
+   "difference": 0.022123597394515027,
+   "ci": [
+    -0.023748346294894137,
+    0.0675362064783075
+   ],
+   "p_one_sided": 0.1746,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 nearest training paintings (CLIP) vs ST3 language prior",
+   "difference": 0.028973157524713022,
+   "ci": [
+    -0.03107728813168633,
+    0.0898654273622325
+   ],
+   "p_one_sided": 0.172,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 prior + persona Qwen2.5-VL-7B (shared) vs ST3 language prior",
+   "difference": 0.01664294775381464,
+   "ci": [
+    -0.004950854494573572,
+    0.037766600978784565
+   ],
+   "p_one_sided": 0.0638,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 prior + persona Qwen2.5-VL-7B (by language) vs ST3 language prior",
+   "difference": 0.022221400384790202,
+   "ci": [
+    -0.014495432839393101,
+    0.05950631703800737
+   ],
+   "p_one_sided": 0.116,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 prior + persona Qwen2.5-VL-7B (contrast) vs ST3 language prior",
+   "difference": 0.016896332285590565,
+   "ci": [
+    -0.0017504012372883846,
+    0.03516053209410638
+   ],
+   "p_one_sided": 0.035,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 prior + persona Gemma 3 12B (shared) vs ST3 language prior",
+   "difference": -0.021459880523019836,
+   "ci": [
+    -0.05558166141643771,
+    0.011079233807487666
+   ],
+   "p_one_sided": 0.894,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 prior + persona Gemma 3 12B (by language) vs ST3 language prior",
+   "difference": -0.011435359598220174,
+   "ci": [
+    -0.052913710544087056,
+    0.028874299726525117
+   ],
+   "p_one_sided": 0.6926,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 prior + persona Gemma 3 12B (contrast) vs ST3 language prior",
+   "difference": 0.006172757668511941,
+   "ci": [
+    -0.0007318389094536539,
+    0.013605304644006071
+   ],
+   "p_one_sided": 0.0466,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 prior + persona Qwen2.5-VL-7B (shared) vs ST3 CLIP ViT-B/32, language-specific",
+   "difference": -0.06747589476051336,
+   "ci": [
+    -0.11331383943607581,
+    -0.02146256461119464
+   ],
+   "p_one_sided": 0.9986,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 prior + persona Qwen2.5-VL-7B (by language) vs ST3 CLIP ViT-B/32, language-specific",
+   "difference": -0.061897442129537794,
+   "ci": [
+    -0.11136186884932492,
+    -0.014069970042030998
+   ],
+   "p_one_sided": 0.9946,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 prior + persona Qwen2.5-VL-7B (contrast) vs ST3 CLIP ViT-B/32, language-specific",
+   "difference": -0.06722251022873743,
+   "ci": [
+    -0.11192013899022628,
+    -0.02258196511482846
+   ],
+   "p_one_sided": 0.9986,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 prior + persona Gemma 3 12B (shared) vs ST3 CLIP ViT-B/32, language-specific",
+   "difference": -0.10557872303734783,
+   "ci": [
+    -0.1589455613791592,
+    -0.052695744491100045
+   ],
+   "p_one_sided": 1.0,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 prior + persona Gemma 3 12B (by language) vs ST3 CLIP ViT-B/32, language-specific",
+   "difference": -0.09555420211254817,
+   "ci": [
+    -0.15271985470221056,
+    -0.037639990921307875
+   ],
+   "p_one_sided": 0.999,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 contrast: ST3 prior + persona Gemma 3 12B (contrast) vs ST3 CLIP ViT-B/32, language-specific",
+   "difference": -0.07794608484581605,
+   "ci": [
+    -0.11983286423840157,
+    -0.03681255585377686
+   ],
+   "p_one_sided": 0.9998,
+   "better": "higher"
+  },
+  {
+   "comparison": "ST3 log loss: ST3 CLIP ViT-B/32, shared weights vs ST3 language prior",
+   "difference": -0.1011870485677252,
+   "ci": [
+    -0.15721985027995103,
+    -0.043240882158020764
+   ],
+   "p_one_sided": 0.0004,
+   "better": "lower"
+  },
+  {
+   "comparison": "ST3 log loss: ST3 CLIP ViT-B/32, language-specific vs ST3 CLIP ViT-B/32, shared weights",
+   "difference": -0.016145446552831344,
+   "ci": [
+    -0.023937851441414616,
+    -0.008108608960869207
+   ],
+   "p_one_sided": 0.0,
+   "better": "lower"
+  },
+  {
+   "comparison": "ST3 log loss: ST3 prior + persona Qwen2.5-VL-7B (shared) vs ST3 language prior",
+   "difference": -0.08301310193883227,
+   "ci": [
+    -0.13251859249236259,
+    -0.036751582625561004
+   ],
+   "p_one_sided": 0.0004,
+   "better": "lower"
+  },
+  {
+   "comparison": "ST3 log loss: ST3 prior + persona Qwen2.5-VL-7B (by language) vs ST3 language prior",
+   "difference": -0.08277701459783382,
+   "ci": [
+    -0.13475126677904917,
+    -0.0329752620922645
+   ],
+   "p_one_sided": 0.0006,
+   "better": "lower"
+  },
+  {
+   "comparison": "ST3 log loss: ST3 prior + persona Qwen2.5-VL-7B (contrast) vs ST3 language prior",
+   "difference": -0.08378803219515807,
+   "ci": [
+    -0.13358199484205174,
+    -0.03739997467709306
+   ],
+   "p_one_sided": 0.0002,
+   "better": "lower"
+  },
+  {
+   "comparison": "ST3 log loss: ST3 prior + persona Gemma 3 12B (shared) vs ST3 language prior",
+   "difference": -0.05322244829911926,
+   "ci": [
+    -0.09251245809491715,
+    -0.0138128597435146
+   ],
+   "p_one_sided": 0.0022,
+   "better": "lower"
+  },
+  {
+   "comparison": "ST3 log loss: ST3 prior + persona Gemma 3 12B (by language) vs ST3 language prior",
+   "difference": -0.05326225070191115,
+   "ci": [
+    -0.09333596998631073,
+    -0.012655506789710098
+   ],
+   "p_one_sided": 0.0028,
+   "better": "lower"
+  },
+  {
+   "comparison": "ST3 log loss: ST3 prior + persona Gemma 3 12B (contrast) vs ST3 language prior",
+   "difference": -0.06378907986235938,
+   "ci": [
+    -0.1107820864362864,
+    -0.016780550167334873
+   ],
+   "p_one_sided": 0.0036,
+   "better": "lower"
+  }
+ ]
+}

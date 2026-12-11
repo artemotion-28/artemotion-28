@@ -1,0 +1,1 @@
+ST3 SigLIP B/16, shared weights

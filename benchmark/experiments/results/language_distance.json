@@ -1,0 +1,238 @@
+{
+ "summary": {
+  "languages": 21,
+  "pairs": 210,
+  "median_shared_paintings": 376.0,
+  "noise_share_of_raw_msd": 0.5885915425747954,
+  "specific_share_of_total": 0.690385602743727,
+  "specific_same_region_mean": 0.02178827530597031,
+  "specific_cross_region_mean": 0.026097055374783622,
+  "same_region_pairs": 23
+ },
+ "mantel": [
+  {
+   "distance": "geographic",
+   "divergence": "total",
+   "spearman": 0.049315663134570586,
+   "mantel_p": 0.27117288271172885
+  },
+  {
+   "distance": "geographic",
+   "divergence": "offset",
+   "spearman": -0.052143067708046505,
+   "mantel_p": 0.7284271572842715
+  },
+  {
+   "distance": "geographic",
+   "divergence": "specific",
+   "spearman": 0.0965198433394991,
+   "mantel_p": 0.14038596140385962
+  },
+  {
+   "distance": "genetic",
+   "divergence": "total",
+   "spearman": 0.18994778023865122,
+   "mantel_p": 0.006099390060993901
+  },
+  {
+   "distance": "genetic",
+   "divergence": "offset",
+   "spearman": -0.010857544122575093,
+   "mantel_p": 0.5363463653634637
+  },
+  {
+   "distance": "genetic",
+   "divergence": "specific",
+   "spearman": 0.23454196253847095,
+   "mantel_p": 0.000999900009999
+  },
+  {
+   "distance": "syntactic",
+   "divergence": "total",
+   "spearman": 0.08691333804686618,
+   "mantel_p": 0.1217878212178782
+  },
+  {
+   "distance": "syntactic",
+   "divergence": "offset",
+   "spearman": 0.013421818683823566,
+   "mantel_p": 0.37896210378962103
+  },
+  {
+   "distance": "syntactic",
+   "divergence": "specific",
+   "spearman": 0.1292222588660903,
+   "mantel_p": 0.04609539046095391
+  },
+  {
+   "distance": "phonological",
+   "divergence": "total",
+   "spearman": 0.17863549522495872,
+   "mantel_p": 0.0734926507349265
+  },
+  {
+   "distance": "phonological",
+   "divergence": "offset",
+   "spearman": 0.294961467604371,
+   "mantel_p": 0.0031996800319968005
+  },
+  {
+   "distance": "phonological",
+   "divergence": "specific",
+   "spearman": 0.038823715509762824,
+   "mantel_p": 0.36196380361963804
+  },
+  {
+   "distance": "inventory",
+   "divergence": "total",
+   "spearman": 0.09132722148864991,
+   "mantel_p": 0.251974802519748
+  },
+  {
+   "distance": "inventory",
+   "divergence": "offset",
+   "spearman": 0.1297152483134891,
+   "mantel_p": 0.1337866213378662
+  },
+  {
+   "distance": "inventory",
+   "divergence": "specific",
+   "spearman": 0.06339887913740067,
+   "mantel_p": 0.3290670932906709
+  },
+  {
+   "distance": "different region",
+   "divergence": "total",
+   "spearman": 0.08262793609160378,
+   "mantel_p": 0.1660833916608339
+  },
+  {
+   "distance": "different region",
+   "divergence": "offset",
+   "spearman": 0.10803256788841348,
+   "mantel_p": 0.0922907709229077
+  },
+  {
+   "distance": "different region",
+   "divergence": "specific",
+   "spearman": 0.061499331428910585,
+   "mantel_p": 0.24267573242675733
+  }
+ ],
+ "least_divergent": [
+  {
+   "a": "Setswana",
+   "b": "Turkish",
+   "paintings": 100,
+   "specific": -0.018043999999999977,
+   "offset": 0.0014439999999999857
+  },
+  {
+   "a": "Burmese",
+   "b": "Setswana",
+   "paintings": 33,
+   "specific": -0.010934598510356087,
+   "offset": 2.550760126517735e-05
+  },
+  {
+   "a": "Igbo",
+   "b": "Setswana",
+   "paintings": 275,
+   "specific": -0.003377983471074363,
+   "offset": 0.0009779834710743774
+  },
+  {
+   "a": "Burmese",
+   "b": "Turkish",
+   "paintings": 103,
+   "specific": -0.0024252917932812267,
+   "offset": 4.1893151517069127e-07
+  },
+  {
+   "a": "Burmese",
+   "b": "IsiZulu",
+   "paintings": 111,
+   "specific": -0.0021957994030065856,
+   "offset": 0.0015951988024060096
+  },
+  {
+   "a": "Igbo",
+   "b": "IsiZulu",
+   "paintings": 675,
+   "specific": -0.0021521207133058887,
+   "offset": 0.012878046639231833
+  },
+  {
+   "a": "Arabic",
+   "b": "Setswana",
+   "paintings": 162,
+   "specific": -0.0010750817117986915,
+   "offset": 0.009552447966942736
+  },
+  {
+   "a": "Tagalog",
+   "b": "Thai",
+   "paintings": 121,
+   "specific": 0.00101321096705877,
+   "offset": 0.000212028439998815
+  }
+ ],
+ "most_divergent": [
+  {
+   "a": "Hindi",
+   "b": "Kyrgyz",
+   "paintings": 399,
+   "specific": 0.07923629879545444,
+   "offset": 0.05541222728164307
+  },
+  {
+   "a": "Kyrgyz",
+   "b": "Setswana",
+   "paintings": 182,
+   "specific": 0.08137755102040822,
+   "offset": 0.0371938775510204
+  },
+  {
+   "a": "Kyrgyz",
+   "b": "Tamil",
+   "paintings": 281,
+   "specific": 0.08430008344485115,
+   "offset": 0.0322123720711631
+  },
+  {
+   "a": "Kyrgyz",
+   "b": "Yoruba",
+   "paintings": 471,
+   "specific": 0.08562794974779239,
+   "offset": 0.017160443741238086
+  },
+  {
+   "a": "Indonesian",
+   "b": "Kyrgyz",
+   "paintings": 93,
+   "specific": 0.08606488789680901,
+   "offset": 0.017222362487215596
+  },
+  {
+   "a": "Kyrgyz",
+   "b": "Swahili",
+   "paintings": 511,
+   "specific": 0.08745758990404198,
+   "offset": 0.014721144603459684
+  },
+  {
+   "a": "Arabic",
+   "b": "Kyrgyz",
+   "paintings": 258,
+   "specific": 0.09037242353223969,
+   "offset": 0.08293507000781201
+  },
+  {
+   "a": "Kyrgyz",
+   "b": "Tagalog",
+   "paintings": 304,
+   "specific": 0.09123907017504604,
+   "offset": 0.01621393734375097
+  }
+ ]
+}

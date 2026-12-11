@@ -1,0 +1,39 @@
+{
+ "noise": {
+  "copy_jsd_observed": 0.1033044389757207,
+  "copy_jsd_null": 0.06845161042149238,
+  "copy_logloss_observed": 1.053462371331727,
+  "copy_logloss_null": 0.8202040264411633,
+  "triples": 2320
+ },
+ "propriety": [
+  {
+   "true_rate": 0.6,
+   "argmin_expected_jsd": 0.61,
+   "argmin_expected_logloss": 0.6,
+   "expected_jsd_at_true_rate": 0.0477286912734554,
+   "expected_jsd_at_argmin": 0.047638375779515324
+  },
+  {
+   "true_rate": 0.7,
+   "argmin_expected_jsd": 0.72,
+   "argmin_expected_logloss": 0.7,
+   "expected_jsd_at_true_rate": 0.04980889851528916,
+   "expected_jsd_at_argmin": 0.04939589207725717
+  },
+  {
+   "true_rate": 0.8,
+   "argmin_expected_jsd": 0.83,
+   "argmin_expected_logloss": 0.8,
+   "expected_jsd_at_true_rate": 0.05088720729149958,
+   "expected_jsd_at_argmin": 0.049686421726042526
+  },
+  {
+   "true_rate": 0.9,
+   "argmin_expected_jsd": 0.94,
+   "argmin_expected_logloss": 0.9,
+   "expected_jsd_at_true_rate": 0.04393946848475877,
+   "expected_jsd_at_argmin": 0.04061291492217243
+  }
+ ]
+}

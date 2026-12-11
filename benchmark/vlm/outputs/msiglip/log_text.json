@@ -1,0 +1,39 @@
+{
+ "args": {
+  "mode": "text",
+  "model": "google/siglip-base-patch16-256-multilingual",
+  "epochs": 4,
+  "patience": 1,
+  "batch_size": 64,
+  "lr": 2e-05,
+  "head_lr": 0.001,
+  "max_length": 64,
+  "seed": 0,
+  "limit_train": null,
+  "limit_dev": null
+ },
+ "epochs": [
+  {
+   "epoch": 1,
+   "early_stop_macro_f1": 0.5436,
+   "minutes": 9.2
+  },
+  {
+   "epoch": 2,
+   "early_stop_macro_f1": 0.5596,
+   "minutes": 18.4
+  },
+  {
+   "epoch": 3,
+   "early_stop_macro_f1": 0.5508,
+   "minutes": 27.7
+  },
+  {
+   "epoch": 4,
+   "early_stop_macro_f1": 0.5483,
+   "minutes": 36.8
+  }
+ ],
+ "best_early_stop_macro_f1": 0.5596,
+ "gpu": "NVIDIA GB10"
+}

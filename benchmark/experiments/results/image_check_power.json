@@ -1,0 +1,107 @@
+{
+ "power": [
+  {
+   "alpha": 0.0,
+   "f1": 0.3663,
+   "gain": 0.0,
+   "rows_changed_by_image": 0.0,
+   "dev_pass": false,
+   "power_test_size": 0.0,
+   "naive_pass_test_size": 0.0
+  },
+  {
+   "alpha": 0.02,
+   "f1": 0.367,
+   "gain": 0.0007,
+   "rows_changed_by_image": 0.0052,
+   "dev_pass": false,
+   "power_test_size": 0.224,
+   "naive_pass_test_size": 0.937
+  },
+  {
+   "alpha": 0.05,
+   "f1": 0.3682,
+   "gain": 0.0019,
+   "rows_changed_by_image": 0.0129,
+   "dev_pass": true,
+   "power_test_size": 0.472,
+   "naive_pass_test_size": 0.981
+  },
+  {
+   "alpha": 0.1,
+   "f1": 0.3709,
+   "gain": 0.0046,
+   "rows_changed_by_image": 0.0262,
+   "dev_pass": true,
+   "power_test_size": 0.783,
+   "naive_pass_test_size": 0.981
+  },
+  {
+   "alpha": 0.2,
+   "f1": 0.3728,
+   "gain": 0.0065,
+   "rows_changed_by_image": 0.0513,
+   "dev_pass": true,
+   "power_test_size": 0.738,
+   "naive_pass_test_size": 0.994
+  },
+  {
+   "alpha": 0.3,
+   "f1": 0.3788,
+   "gain": 0.0125,
+   "rows_changed_by_image": 0.0779,
+   "dev_pass": true,
+   "power_test_size": 0.964,
+   "naive_pass_test_size": 1.0
+  },
+  {
+   "alpha": 0.5,
+   "f1": 0.3839,
+   "gain": 0.0176,
+   "rows_changed_by_image": 0.1278,
+   "dev_pass": true,
+   "power_test_size": 0.942,
+   "naive_pass_test_size": 1.0
+  },
+  {
+   "alpha": 0.75,
+   "f1": 0.3948,
+   "gain": 0.0285,
+   "rows_changed_by_image": 0.1899,
+   "dev_pass": true,
+   "power_test_size": 1.0,
+   "naive_pass_test_size": 1.0
+  },
+  {
+   "alpha": 1.0,
+   "f1": 0.3955,
+   "gain": 0.0292,
+   "rows_changed_by_image": 0.2393,
+   "dev_pass": true,
+   "power_test_size": 0.999,
+   "naive_pass_test_size": 1.0
+  }
+ ],
+ "size": [
+  {
+   "noise_rate": 0.05,
+   "mcnemar_pass": 0.057,
+   "naive_pass": 0.513
+  },
+  {
+   "noise_rate": 0.1,
+   "mcnemar_pass": 0.044,
+   "naive_pass": 0.512
+  },
+  {
+   "noise_rate": 0.2,
+   "mcnemar_pass": 0.053,
+   "naive_pass": 0.504
+  },
+  {
+   "noise_rate": 0.4,
+   "mcnemar_pass": 0.058,
+   "naive_pass": 0.505
+  }
+ ]
+}

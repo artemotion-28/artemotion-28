@@ -1,0 +1,8 @@
+{"system": "ST2 source/prior blend (official baseline)", "log_loss": 0.795384, "jsd": 0.079094, "pearson": 0.555565, "languages_scored": 21}
+{"system": "ST2 per-pair calibration", "log_loss": 0.789689, "jsd": 0.076045, "pearson": 0.578469, "languages_scored": 21}
+{"system": "ST2 multi-source", "log_loss": 0.729737, "jsd": 0.059254, "pearson": 0.707233, "languages_scored": 21}
+{"system": "ST2 multi-source + CLIP image", "log_loss": 0.714555, "jsd": 0.053233, "pearson": 0.730689, "languages_scored": 21}
+{"system": "ST2 multi-source + persona Qwen2.5-VL-7B", "log_loss": 0.727852, "jsd": 0.058553, "pearson": 0.715882, "languages_scored": 21}
+{"system": "ST2 multi-source + CLIP image + persona Qwen2.5-VL-7B", "log_loss": 0.715503, "jsd": 0.053206, "pearson": 0.733707, "languages_scored": 21}
+{"system": "ST2 multi-source + persona Gemma 3 12B", "log_loss": 0.724537, "jsd": 0.05783, "pearson": 0.712937, "languages_scored": 21}
+{"system": "ST2 multi-source + CLIP image + persona Gemma 3 12B", "log_loss": 0.714604, "jsd": 0.05314, "pearson": 0.729257, "languages_scored": 21}
