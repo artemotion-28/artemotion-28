@@ -1,0 +1,15 @@
+{"system": "ST3 language prior", "contrast": 0.364394, "log_loss": 0.867758, "paintings_scored": 82, "languages_scored": 17}
+{"system": "ST3 CLIP ViT-B/32, shared weights", "contrast": 0.370488, "log_loss": 0.766571, "paintings_scored": 82, "languages_scored": 17}
+{"system": "ST3 CLIP ViT-B/32, language-specific", "contrast": 0.448513, "log_loss": 0.750425, "paintings_scored": 82, "languages_scored": 17}
+{"system": "ST3 SigLIP B/16, shared weights", "contrast": 0.369603, "log_loss": 0.774729, "paintings_scored": 82, "languages_scored": 17}
+{"system": "ST3 SigLIP B/16, language-specific", "contrast": 0.448636, "log_loss": 0.757241, "paintings_scored": 82, "languages_scored": 17}
+{"system": "ST3 DINOv2-B, shared weights", "contrast": 0.370334, "log_loss": 0.8067, "paintings_scored": 82, "languages_scored": 17}
+{"system": "ST3 DINOv2-B, language-specific", "contrast": 0.432067, "log_loss": 0.78815, "paintings_scored": 82, "languages_scored": 17}
+{"system": "ST3 style + genre metadata, language-specific", "contrast": 0.426389, "log_loss": 0.832551, "paintings_scored": 82, "languages_scored": 17}
+{"system": "ST3 nearest training paintings (CLIP)", "contrast": 0.393367, "log_loss": 0.792747, "paintings_scored": 82, "languages_scored": 17}
+{"system": "ST3 prior + persona Qwen2.5-VL-7B (shared)", "contrast": 0.381037, "log_loss": 0.784745, "paintings_scored": 82, "languages_scored": 17}
+{"system": "ST3 prior + persona Qwen2.5-VL-7B (by language)", "contrast": 0.386615, "log_loss": 0.784981, "paintings_scored": 82, "languages_scored": 17}
+{"system": "ST3 prior + persona Qwen2.5-VL-7B (contrast)", "contrast": 0.38129, "log_loss": 0.78397, "paintings_scored": 82, "languages_scored": 17}
+{"system": "ST3 prior + persona Gemma 3 12B (shared)", "contrast": 0.342934, "log_loss": 0.814535, "paintings_scored": 82, "languages_scored": 17}
+{"system": "ST3 prior + persona Gemma 3 12B (by language)", "contrast": 0.352958, "log_loss": 0.814495, "paintings_scored": 82, "languages_scored": 17}
+{"system": "ST3 prior + persona Gemma 3 12B (contrast)", "contrast": 0.370567, "log_loss": 0.803969, "paintings_scored": 82, "languages_scored": 17}

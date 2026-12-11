@@ -1,0 +1,13 @@
+{
+ "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "job": "persona",
+ "orders": 2,
+ "max_side": 448,
+ "dtype": "bf16",
+ "rows": 18524,
+ "nan_retries": 0,
+ "seconds": 5363,
+ "gpu": "NVIDIA GB10",
+ "torch": "2.14.1+cu130",
+ "transformers": "4.57.6"
+}
