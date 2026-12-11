@@ -41,6 +41,11 @@ Image and text embeddings are cached in `experiments/cache/` on first use (not
 tracked). Every score goes through the scorers in `scorers/`, and
 `bootstrap.py` checks that its reimplementation of each metric reproduces them.
 
+Re-encoding the captions on different hardware changes the frozen-encoder
+embeddings slightly; for mE5 this moves macro-F1 by about 0.002. The scores in
+the paper are those of the predictions in `experiments/results/predictions/`,
+which `bootstrap.py` reproduces exactly.
+
 To regenerate the GPU outputs (needs a CUDA GPU):
 
 ```bash
